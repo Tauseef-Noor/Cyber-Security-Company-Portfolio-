@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Header</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        #header-placeholder {
+            margin-bottom: 30px;
+        }
+        .content {
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Placeholder -->
+    <div id="header-placeholder"></div>
+    
+    <!-- Include Header Script -->
+    <script src="js/header.js"></script>
+    
+    <div class="content">
+        <h1>Header Test Page</h1>
+        <p>If you can see the header above, it's working correctly.</p>
+    </div>
+    
+    <script>
+        // Log any errors to console
+        window.onerror = function(message, source, lineno, colno, error) {
+            console.error("Error:", message, "at", source, "line", lineno);
+            return true;
+        };
+    </script>
+</body>
+</html>
